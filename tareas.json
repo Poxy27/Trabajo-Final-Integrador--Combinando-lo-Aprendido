@@ -1,0 +1,35 @@
+[
+  {
+    "id": "188f6e6c-51bd-4361-adde-e2c33e838a67",
+    "titulo": "Estudiar Matematicas",
+    "descripcion": "Multiplicaciones",
+    "estado": "P",
+    "dificultad": 1,
+    "creacion": "2026-12-10T20:28:38.952Z",
+    "ultimaEdicion": "2026-12-10T20:29:23.895Z",
+    "vencimiento": "2026-12-13T02:59:59.999Z",
+    "relacionadas": []
+  },
+  {
+    "id": "4e82763f-c8eb-4f18-b7f8-b95a26523a6d",
+    "titulo": "Lengua",
+    "descripcion": "Analisis de oraciones",
+    "estado": "T",
+    "dificultad": 1,
+    "creacion": "2026-12-10T20:30:54.583Z",
+    "ultimaEdicion": "2026-12-10T20:30:54.583Z",
+    "vencimiento": "2026-11-06T02:59:59.999Z",
+    "relacionadas": []
+  },
+  {
+    "id": "3a08132f-71c8-457b-9b31-6d11694b040f",
+    "titulo": "Proyecto Programacion",
+    "descripcion": "Terminar sistema",
+    "estado": "P",
+    "dificultad": 3,
+    "creacion": "2026-12-10T20:31:39.333Z",
+    "ultimaEdicion": "2026-12-10T20:31:39.333Z",
+    "vencimiento": "2027-02-24T02:59:59.999Z",
+    "relacionadas": []
+  }
+]
